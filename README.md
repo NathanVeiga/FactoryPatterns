@@ -21,5 +21,5 @@ para Android e iOS, utilizando uma fábrica abstrata.
 
 Execute as seguintes classes:
 
-- factorymethod.Main
+- factorymethod.FactoryMethodMain
 - abstractfactory.AbstractFactoryMain
